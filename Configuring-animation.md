@@ -1,0 +1,44 @@
+One can customize both hide and show animation for the notification bar.
+You can either use one of the animation presets or provide your own animation closure.
+
+## Using animation presets
+
+There are animation presets defined in `DodoAnimations` enum.
+
+```Swift
+// Use existing animations
+view.dodo.style.bar.animationShow = DodoAnimations.Rotate.show
+view.dodo.style.bar.animationHide = DodoAnimations.SlideRight.hide
+```
+
+```Swift
+// Turn off animation
+view.dodo.style.bar.animationShow = DodoAnimations.NoAnimation.show
+view.dodo.style.bar.animationHide = DodoAnimations.NoAnimation.hide
+```
+
+```Swift
+// Customize duration of the animation
+view.dodo.style.bar.animationShowDuration = 0.5
+view.dodo.style.bar.animationHideDuration = 1
+```
+
+## Custom animation closure
+
+```Swift
+view.dodo.style.bar.animationShow = { view, duration, locationTop, onCompleted in
+  let actualDuration = duration ?? 0.5
+  view.alpha = 0
+
+  UIView.animateWithDuration(actualDuration,
+    animations: {
+      view.alpha = 1
+    },
+    completion: { finished in
+      onCompleted()
+    }
+  )
+}
+```
+
+**Note**: The `onCompleted` argument callback needs to be called from your custom animation handler at some point.
