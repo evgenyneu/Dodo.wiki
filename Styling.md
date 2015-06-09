@@ -1,11 +1,33 @@
 <img src='https://raw.githubusercontent.com/exchangegroup/Dodo/master/Graphics/Paintings/daftleven_dodo.jpg' width='300' alt='Painting of a dodo head by Cornelis Saftleven'>
 
+
+One can style the notification bar for the given view by using its `dodo.style` property.
+
+```
+view.dodo.style.bar.backgroundColor = UIColor.blackColor()
+```
+
+One can also change styles for all **success** notification bars:
+
+```
+DodoPresets.Success.style.bar.backgroundColor = UIColor.blackColor()
+DodoPresets.Error.style.bar.backgroundColor = UIColor.purpleColor()
+```
+
+Finally, one can change default styles for all types of notification bars:
+
+```
+DodoBarDefaultStyles.cornerRadius = 0
+DodoButtonDefaultStyles.size = CGSize(width: 40, height: 40)
+DodoLabelDefaultStyles.font = UIFont.preferredFontForTextStyle(UIFontTextStyleFootnote)
+```
+
 ## Bar styles
 
 Bar styles describe the appearance and behaviour of the whole notification bar. One can use `style.bar` property for styling the notification bar. For example:
 
 ```
-view.style.bar.locationTop = true
+view.dodo.style.bar.locationTop = true
 ```
 
 List of available bar styles:
