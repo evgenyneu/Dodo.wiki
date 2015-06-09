@@ -8,16 +8,16 @@ view.style.bar.locationTop = true
 
 Here is the list of available styles:
 
-* **animationHide**
-* **animationHideDuration**
-* **animationShow**
-* **animationShowDuration**
-* **backgroundColor**
-* **borderColor**
-* **borderWidth**
-* **cornerRadius**
-* **debugMode**
-* **hideAfterDelaySeconds**
-* **hideOnTap**
-* **locationTop**
-* **marginToSuperview**
+* **animationHide**: Specify a closure for animating the bar when it is hidden.
+* **animationHideDuration**: Duration of hide animation. When nil it uses default duration for selected animation function.
+* **animationShow**: Specify a closure for animating the bar when it is shown.
+* **animationShowDuration**: Duration of show animation. When nil it uses default duration for selected animation function.
+* **backgroundColor**: Background color of the bar.
+* **borderColor**: Color of toolbar border.
+* **borderWidth**: Border width of the bar.
+* **cornerRadius**: Corner radius of the bar view.
+* **debugMode**: Highlights the view background for spotting layout issues.
+* **hideAfterDelaySeconds**: Hides the bar automatically after the specified number of seconds. The bar is kept on screen indefinitely if the value is zero.
+* **hideOnTap**: When true the bar is hidden when user taps on it.
+* **locationTop**: Position of the bar. When true the bar is shown on top of the screen.
+* **marginToSuperview**: Margin between the bar edge and its superiew.
