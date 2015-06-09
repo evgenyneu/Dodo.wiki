@@ -40,6 +40,6 @@ List of available styles:
 * **horizontalMarginToBar**: Horizontal margin between the bar edge and the button.
 * **icon**: When set it shows one of the default Dodo icons. Use `image` property to supply a custom image.
 * **image**: Custom image for the button. One can also use the `icon` property to show one of the default Dodo icons. The color of the image can be changes with tintColor property.
-* **onTap**: Supply a function that will be called whe user taps the button.
+* **onTap**: Supply a function that will be called when user taps the button.
 * **size**: Size of the button.
-* **tintColor**: Replaces the color of the image or icon. The origial colors are used when nil.
+* **tintColor**: Replaces the color of the image or icon. The original colors are used when nil.
