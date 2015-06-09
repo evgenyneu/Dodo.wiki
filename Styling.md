@@ -57,3 +57,10 @@ view.dodo.style.label.font = UIFont.preferredFontForTextStyle(UIFontTextStyleHea
 ```
 
 List of available label styles:
+
+* **color**: Color of the label text.
+* **font**: Font of the label text.
+* **horizontalMargin**: Margin between the bar/button edge and the label.
+* **numberOfLines**: The maximum number of lines in the label.
+* **shadowColor**: Color of text shadow.
+* **shadowOffset**: Text shadow offset.
