@@ -17,6 +17,8 @@ DodoPresets.Success.style.bar.backgroundColor = UIColor.blackColor()
 DodoPresets.Error.style.bar.backgroundColor = UIColor.purpleColor()
 ```
 
+**Note**: The corresponding property of the view style must be `nil` in order for preset styles to be applied.
+
 ### Default styles for all bars
 
 Finally, one can change default styles for all types of notification bars:
@@ -26,6 +28,9 @@ DodoBarDefaultStyles.cornerRadius = 0
 DodoButtonDefaultStyles.size = CGSize(width: 40, height: 40)
 DodoLabelDefaultStyles.font = UIFont.preferredFontForTextStyle(UIFontTextStyleFootnote)
 ```
+
+**Note**: The corresponding property of the view and preset styles must be `nil` in order for default styles to be applied.
+
 
 ## Bar styles
 
