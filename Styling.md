@@ -2,7 +2,7 @@
 
 ### Styling a single view bar
 
-One can style the notification bar for the given view by using its `dodo.style` property.
+One can style notification bar for the given view by using its `dodo.style` property.
 
 ```Swift
 view.dodo.style.bar.backgroundColor = UIColor.blackColor()
