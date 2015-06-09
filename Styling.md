@@ -35,7 +35,7 @@ view.dodo.style.leftButton.tintColor = DodoIcons.Close
 view.dodo.style.rightButton.tintColor = DodoIcons.Reload
 ```
 
-List of available styles:
+List of available button styles:
 
 * **accessibilityLabel**: This text is spoken by the device when it is in accessibility mode. It is recommended to always set the accessibility label for your button. The text can be a short localized description of the button function, for example: "Close", "Reload" etc.
 * **hideOnTap**: When true it hides the bar when the button is tapped.
@@ -45,3 +45,15 @@ List of available styles:
 * **onTap**: Supply a function that will be called when user taps the button.
 * **size**: Size of the button.
 * **tintColor**: Replaces the color of the image or icon. The original colors are used when nil.
+
+
+
+## Label styles
+
+Button styles describe the appearance of the bar's text label. One can use `style.label` property the label, for example:
+
+```
+view.dodo.style.label.font = UIFont.preferredFontForTextStyle(UIFontTextStyleHeadline)
+```
+
+List of available label styles:
