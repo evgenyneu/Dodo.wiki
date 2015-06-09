@@ -1,5 +1,6 @@
 <img src='https://raw.githubusercontent.com/exchangegroup/Dodo/master/Graphics/Paintings/daftleven_dodo.jpg' width='300' alt='Painting of a dodo head by Cornelis Saftleven'>
 
+### Styling a single view bar
 
 One can style the notification bar for the given view by using its `dodo.style` property.
 
@@ -7,12 +8,16 @@ One can style the notification bar for the given view by using its `dodo.style` 
 view.dodo.style.bar.backgroundColor = UIColor.blackColor()
 ```
 
-One can also change styles for all **success** notification bars:
+### Styling success, info, warning and error bars
+
+Here is how one can style all **success** and **error** bars:
 
 ```
 DodoPresets.Success.style.bar.backgroundColor = UIColor.blackColor()
 DodoPresets.Error.style.bar.backgroundColor = UIColor.purpleColor()
 ```
+
+### Default styles for all bars
 
 Finally, one can change default styles for all types of notification bars:
 
