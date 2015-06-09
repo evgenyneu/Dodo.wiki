@@ -29,8 +29,8 @@ List of available bar styles:
 Button styles describe the appearance and behaviour of one of two bar buttons. One can use `style.leftButton` and `style.rightButton` property for styling the buttons. For example:
 
 ```
-view.dodo.style.leftButton.tintColor = buttonTintColor
-view.dodo.style.rightButton.tintColor = buttonTintColor
+view.dodo.style.leftButton.tintColor = DodoIcons.Close
+view.dodo.style.rightButton.tintColor = DodoIcons.Reload
 ```
 
 List of available styles:
