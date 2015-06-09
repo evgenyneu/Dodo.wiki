@@ -1,6 +1,6 @@
 <img src='https://raw.githubusercontent.com/exchangegroup/Dodo/master/Graphics/Paintings/dodo_reunion-Rothschild_original.jpg' alt='Drawing of White Dodo byFrederick William Frohawk' width='314'>
 
-One can customize both hide and show animation for the notification bar.
+One can customize both hide and show animation for the notification bar before it is shown.
 You can either use one of the animation presets or provide your own animation closure.
 
 ## Using animation presets
