@@ -1,12 +1,12 @@
-## Bar
+## Bar styles
 
-One can use `style.bar` property for styling the notification bar.
+Bar styles describe the appearance and behaviour of the whole notification bar. One can use `style.bar` property for styling the notification bar. For example:
 
 ```
 view.style.bar.locationTop = true
 ```
 
-Here is the list of available styles:
+List of available bar styles:
 
 * **animationHide**: Specify a function for animating the bar when it is hidden. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.hide`.
 * **animationHideDuration**: Duration of hide animation. When nil it uses default duration for selected animation function.
@@ -21,3 +21,25 @@ Here is the list of available styles:
 * **hideOnTap**: When true the bar is hidden when user taps on it. Default value: false.
 * **locationTop**: Position of the bar. When true the bar is shown on top of the screen. Default value: true.
 * **marginToSuperview**: Margin between the bar edge and its superview.
+
+
+
+## Button styles
+
+Button styles describe the appearance and behaviour of one of two bar buttons. One can use `style.leftButton` and `style.rightButton` property for styling the buttons. For example:
+
+```
+view.dodo.style.leftButton.tintColor = buttonTintColor
+view.dodo.style.rightButton.tintColor = buttonTintColor
+```
+
+List of available styles:
+
+* **accessibilityLabel**: This text is spoken by the device when it is in accessibility mode. It is recommended to always set the accessibility label for your button. The text can be a short localized description of the button function, for example: "Close", "Reload" etc.
+* **hideOnTap**: When true it hides the bar when the button is tapped.
+* **horizontalMarginToBar**: Horizontal margin between the bar edge and the button.
+* **icon**: When set it shows one of the default Dodo icons. Use `image` property to supply a custom image.
+* **image**: Custom image for the button. One can also use the `icon` property to show one of the default Dodo icons. The color of the image can be changes with tintColor property.
+* **onTap**: Supply a function that will be called whe user taps the button.
+* **size**: Size of the button.
+* **tintColor**: Replaces the color of the image or icon. The origial colors are used when nil.
