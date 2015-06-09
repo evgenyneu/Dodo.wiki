@@ -8,9 +8,9 @@ view.style.bar.locationTop = true
 
 Here is the list of available styles:
 
-* **animationHide**: Specify a closure for animating the bar when it is hidden. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.hide`.
-* **animationHideDuration**: Duration of hide animation. When nil it uses default duration for selected animation function. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.show`.
-* **animationShow**: Specify a closure for animating the bar when it is shown.
+* **animationHide**: Specify a function for animating the bar when it is hidden. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.hide`.
+* **animationHideDuration**: Duration of hide animation. When nil it uses default duration for selected animation function.
+* **animationShow**: Specify a function for animating the bar when it is shown. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.show`.
 * **animationShowDuration**: Duration of show animation. When nil it uses default duration for selected animation function.
 * **backgroundColor**: Background color of the bar.
 * **borderColor**: Color of toolbar border.
