@@ -38,8 +38,8 @@ List of available styles:
 * **accessibilityLabel**: This text is spoken by the device when it is in accessibility mode. It is recommended to always set the accessibility label for your button. The text can be a short localized description of the button function, for example: "Close", "Reload" etc.
 * **hideOnTap**: When true it hides the bar when the button is tapped.
 * **horizontalMarginToBar**: Horizontal margin between the bar edge and the button.
-* **icon**: When set it shows one of the default Dodo icons. Use `image` property to supply a custom image.
-* **image**: Custom image for the button. One can also use the `icon` property to show one of the default Dodo icons. The color of the image can be changes with tintColor property.
+* **icon**: When set it shows one of the default Dodo icons. Use `image` property to supply a custom image. The color of the image can be changed with `tintColor` property.
+* **image**: Custom image for the button. One can also use the `icon` property to show one of the default Dodo icons. The color of the image can be changed with `tintColor` property.
 * **onTap**: Supply a function that will be called when user taps the button.
 * **size**: Size of the button.
 * **tintColor**: Replaces the color of the image or icon. The original colors are used when nil.
