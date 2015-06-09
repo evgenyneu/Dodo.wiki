@@ -1,1 +1,1 @@
-<img src='https://raw.githubusercontent.com/exchangegroup/Dodo/master/Graphics/Dodo.png' alt='Dodo wiki' width='150'>
+<img src='https://raw.githubusercontent.com/exchangegroup/Dodo/master/Graphics/Dodo.png' alt='Dodo wiki' width='220'>
