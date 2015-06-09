@@ -4,7 +4,7 @@
 
 One can style the notification bar for the given view by using its `dodo.style` property.
 
-```
+```Swift
 view.dodo.style.bar.backgroundColor = UIColor.blackColor()
 ```
 
@@ -12,7 +12,7 @@ view.dodo.style.bar.backgroundColor = UIColor.blackColor()
 
 Here is how one can style all **success** and **error** bars:
 
-```
+```Swift
 DodoPresets.Success.style.bar.backgroundColor = UIColor.blackColor()
 DodoPresets.Error.style.bar.backgroundColor = UIColor.purpleColor()
 ```
@@ -21,7 +21,7 @@ DodoPresets.Error.style.bar.backgroundColor = UIColor.purpleColor()
 
 Finally, one can change default styles for all types of notification bars:
 
-```
+```Swift
 DodoBarDefaultStyles.cornerRadius = 0
 DodoButtonDefaultStyles.size = CGSize(width: 40, height: 40)
 DodoLabelDefaultStyles.font = UIFont.preferredFontForTextStyle(UIFontTextStyleFootnote)
