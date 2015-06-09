@@ -17,7 +17,7 @@ Here is the list of available styles:
 * **borderWidth**: Border width of the bar.
 * **cornerRadius**: Corner radius of the bar view.
 * **debugMode**: When true it highlights the view background for spotting layout issues.
-* **hideAfterDelaySeconds**: Hides the bar automatically after the specified number of seconds. The bar is kept on screen indefinitely if the value is zero.
-* **hideOnTap**: When true the bar is hidden when user taps on it.
-* **locationTop**: Position of the bar. When true the bar is shown on top of the screen.
+* **hideAfterDelaySeconds**: Hides the bar automatically after the specified number of seconds. The bar is kept on screen indefinitely if the value is zero. Default value: 0.
+* **hideOnTap**: When true the bar is hidden when user taps on it. Default value: false.
+* **locationTop**: Position of the bar. When true the bar is shown on top of the screen. Default value: true.
 * **marginToSuperview**: Margin between the bar edge and its superiew.
