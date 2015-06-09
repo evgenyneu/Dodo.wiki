@@ -13,7 +13,7 @@ Here is the list of available styles:
 * **animationShow**: Specify a function for animating the bar when it is shown. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.show`.
 * **animationShowDuration**: Duration of show animation. When nil it uses default duration for selected animation function.
 * **backgroundColor**: Background color of the bar.
-* **borderColor**: Color of toolbar border.
+* **borderColor**: Color of bar's border.
 * **borderWidth**: Border width of the bar.
 * **cornerRadius**: Corner radius of the bar view.
 * **debugMode**: Highlights the view background for spotting layout issues.
