@@ -1,3 +1,5 @@
+<img src='https://raw.githubusercontent.com/exchangegroup/Dodo/master/Graphics/Paintings/daftleven_dodo.jpg' width='300' alt='Painting of a dodo head by Cornelis Saftleven'>
+
 ## Bar styles
 
 Bar styles describe the appearance and behaviour of the whole notification bar. One can use `style.bar` property for styling the notification bar. For example:
