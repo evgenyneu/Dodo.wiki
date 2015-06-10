@@ -25,7 +25,9 @@ view.dodo.style.bar.animationShowDuration = 0.5
 view.dodo.style.bar.animationHideDuration = 1
 ```
 
-## Custom animation closure
+## Provide a custom animation closure
+
+You can use your own code for animating the bar view. If you do so, make sure you call the `onCompleted` argument callback.
 
 ```Swift
 view.dodo.style.bar.animationShow = { view, duration, locationTop, onCompleted in
@@ -42,5 +44,3 @@ view.dodo.style.bar.animationShow = { view, duration, locationTop, onCompleted i
   )
 }
 ```
-
-**Note**: The `onCompleted` argument callback needs to be called from your custom animation handler at some point.
