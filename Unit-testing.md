@@ -1,4 +1,4 @@
-Dodo has a built-in `DodoMock` that will help you verify verifying the messages that were shown in your app in unit test.
+Dodo has a built-in `DodoMock` class that will help you verify the messages in unit test.
 
 ## Usage
 
