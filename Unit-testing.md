@@ -1,13 +1,13 @@
-This class is for testing the code that uses Dodo. It helps verifying the messages that were shown in the message bar without actually showing them.
+Dodo has a built-in `DodoMock` that will help you verify verifying the messages that were shown in your app in unit test.
 
-Here is how to use it in your unit test.
+## Usage
 
 1. Create an instance of DodoMock.
-2. Set it to the `view.dodo` property of the view.
-3. Run the code that you are testing.
-4. Finally, verify which messages were shown in the message bar.
+1. Set it to the `view.dodo` property of the view.
+1. Run the code that you are testing.
+1. Finally, verify which messages were shown in the message bar.
 
-### Example
+## Example
 
 ```Swift
 // Supply mock to the view
