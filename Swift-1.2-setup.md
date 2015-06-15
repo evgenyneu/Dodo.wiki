@@ -1,4 +1,4 @@
-Dodo is using Swift 2.0. Here is how to setup the previous version that is compatible with Swift 1.2 projects.
+Dodo is using Swift 2.0. Here is how to setup the previous version that is compatible with older Swift 1.2 projects.
 
 **Add source (iOS 7+)**
 
