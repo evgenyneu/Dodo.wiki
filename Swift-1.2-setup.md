@@ -2,7 +2,7 @@ Dodo is using Swift 2.0. Here is how to setup the previous version that is compa
 
 **Add source (iOS 7+)**
 
-Simply add [DodoDistrib.swift](https://github.com/exchangegroup/Dodo/blob/1.0.17/Distrib/DodoDistrib.swift) file into your Xcode project.
+Simply add [DodoDistrib.swift](https://github.com/exchangegroup/keychain-swift/blob/0.1.8/Distrib/KeychainSwiftDistrib.swift) file into your Xcode project.
 
 **Setup with Carthage (iOS 8+)**
 
