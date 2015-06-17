@@ -1,3 +1,5 @@
+<img src='https://raw.githubusercontent.com/exchangegroup/Dodo/master/Graphics/Paintings/Dodo_VOC_Gelderland_1602.jpg' alt='Compilation of the Gelderland sketches from 1601 of live and recently killed dodos.' width='400'>
+
 Dodo has a built-in `DodoMock` class that will help you verify the messages in unit test.
 
 ## Usage
