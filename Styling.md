@@ -1,5 +1,7 @@
 <img src='https://raw.githubusercontent.com/exchangegroup/Dodo/master/Graphics/Paintings/daftleven_dodo.jpg' width='300' alt='Painting of a dodo head by Cornelis Saftleven'>
 
+Painting of a dodo head by Cornelis Saftleven, 1638. Source: [Wikimedia Commons](https://commons.m.wikimedia.org/wiki/File:Saftleven_dodo.jpg).
+
 ### Styling a single view bar
 
 One can style notification bar for the given view by using its `dodo.style` property. The styles are set before the bar is shown.
