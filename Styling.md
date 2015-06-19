@@ -44,9 +44,9 @@ view.dodo.style.bar.locationTop = true
 
 List of available bar styles:
 
-* **animationHide**: Specify a function for animating the bar when it is hidden. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.hide`.
+* **animationHide**: Specify a function for animating the bar when it is hidden. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.hide`. See animation wiki page for more details.
 * **animationHideDuration**: Duration of hide animation. When nil it uses default duration for selected animation function.
-* **animationShow**: Specify a function for animating the bar when it is shown. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.show`.
+* **animationShow**: Specify a function for animating the bar when it is shown. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.show`. See animation wiki page for more details.
 * **animationShowDuration**: Duration of show animation. When nil it uses default duration for selected animation function.
 * **backgroundColor**: Background color of the bar.
 * **borderColor**: Color of bar's border.
@@ -65,8 +65,8 @@ List of available bar styles:
 Button styles describe the appearance and behaviour of one of two bar buttons. One can use `style.leftButton` and `style.rightButton` property for styling the buttons. For example:
 
 ```
-view.dodo.style.leftButton.tintColor = DodoIcons.Close
-view.dodo.style.rightButton.tintColor = DodoIcons.Reload
+view.dodo.style.leftButton.tintColor = DodoColor.fromHexString("#00000090")
+view.dodo.style.rightButton.tintColor = DodoColor.fromHexString("#00000090")
 ```
 
 List of available button styles:
