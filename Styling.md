@@ -4,7 +4,7 @@
 
 ### Styling a single view bar
 
-One can style notification bar for the given view by using its `dodo.style` property. The styles are set before the bar is shown.
+One can style a message bar for the given view by using its `dodo.style` property. The styles are set before the bar is shown.
 
 ```Swift
 view.dodo.style.bar.backgroundColor = UIColor.blackColor()
@@ -23,7 +23,7 @@ DodoPresets.Error.style.bar.backgroundColor = UIColor.purpleColor()
 
 ### Default styles for all bars
 
-Finally, one can change default styles for all types of notification bars:
+Finally, one can change default styles for all types of message bars:
 
 ```Swift
 DodoBarDefaultStyles.cornerRadius = 0
@@ -36,7 +36,7 @@ DodoLabelDefaultStyles.font = UIFont.preferredFontForTextStyle(UIFontTextStyleFo
 
 ## Bar styles
 
-Bar styles describe the appearance and behaviour of the whole notification bar. One can use `style.bar` property for styling the notification bar. For example:
+Bar styles describe the appearance and behaviour of the whole message bar. One can use `style.bar` property for styling the message bar. For example:
 
 ```
 view.dodo.style.bar.locationTop = true
