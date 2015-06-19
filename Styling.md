@@ -84,7 +84,7 @@ List of available button styles:
 
 ## Label styles
 
-Button styles describe the appearance of the bar's text label. One can use `style.label` property for styling the label, for example:
+Label styles describe the appearance of the bar's text message. One can use `style.label` property for styling the label, for example:
 
 ```
 view.dodo.style.label.font = UIFont.preferredFontForTextStyle(UIFontTextStyleHeadline)
