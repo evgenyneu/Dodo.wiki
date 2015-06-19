@@ -4,7 +4,7 @@
 
 ### Styling a single view bar
 
-One can style a message bar for the given view by using its `dodo.style` property. The styles are set before the bar is shown.
+One can style message bar for the given view by using its `dodo.style` property. The styles are set before the bar is shown.
 
 ```Swift
 view.dodo.style.bar.backgroundColor = UIColor.blackColor()
