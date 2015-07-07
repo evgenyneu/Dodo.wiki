@@ -2,9 +2,10 @@
 
 *Compilation of the Gelderland dodo sketches, 1601. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dodo_(VOC_Gelderland,_1602).jpg).*
 
-Dodo has a built-in `DodoMock` class that will help you verify the messages in unit tests.
 
 ## Usage
+
+Dodo has a built-in `DodoMock` class that will help you verify the messages in unit tests.
 
 1. Create an instance of DodoMock.
 1. Set it to the `view.dodo` property of the view.
