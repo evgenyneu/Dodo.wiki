@@ -57,8 +57,7 @@ List of available bar styles:
 * **hideOnTap**: When true the bar is hidden when user taps on it. Default value: false.
 * **locationTop**: Position of the bar. When true the bar is shown on top of the screen. Default value: true.
 * **marginToSuperview**: Margin between the bar edge and its superview.
-
-
+* **onTap**: Supply a function that will be called when user taps the bar.
 
 ## Button styles
 
