@@ -6,7 +6,7 @@ Simply add [DodoDistrib.swift](https://github.com/marketplacer/Dodo/blob/1.0.17/
 
 **Setup with Carthage (iOS 8+)**
 
-Alternatively, add `github "exchangegroup/Dodo" ~> 1.0` to your Cartfile and run `carthage update`.
+Alternatively, add `github "marketplacer/Dodo" ~> 1.0` to your Cartfile and run `carthage update`.
 
 **Setup with CocoaPods (iOS 8+)**
 
