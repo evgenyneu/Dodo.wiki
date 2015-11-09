@@ -1,4 +1,4 @@
-<img src='https://raw.githubusercontent.com/exchangegroup/Dodo/master/Graphics/Paintings/daftleven_dodo.jpg' width='300' alt='Painting of a dodo head by Cornelis Saftleven'>
+<img src='https://raw.githubusercontent.com/marketplacer/Dodo/master/Graphics/Paintings/daftleven_dodo.jpg' width='300' alt='Painting of a dodo head by Cornelis Saftleven'>
 
 *Painting of a dodo head by Cornelis Saftleven, 1638. Source: [Wikimedia Commons](https://commons.m.wikimedia.org/wiki/File:Saftleven_dodo.jpg).*
 
