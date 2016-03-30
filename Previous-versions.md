@@ -1,4 +1,4 @@
-The following are the versions of Dodo for older versions of Swift language.
+The following are the older versions of Dodo for previous iterations of Swift language.
 
 ## Swift 2.0
 
