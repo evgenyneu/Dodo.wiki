@@ -1,0 +1,8 @@
+## Swift 2.0
+
+* [DodoDistrib.swift](https://github.com/marketplacer/Dodo/blob/2.0.13/Distrib/DodoDistrib.swift)
+* User version `2.0` for Carthage and CocoaPods.
+
+## Swift 1.2
+
+[See Swift 1.2 setup guide](https://github.com/marketplacer/Dodo/wiki/Swift-1.2-setup).
