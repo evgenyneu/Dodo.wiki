@@ -23,7 +23,7 @@ DodoPresets.Error.style.bar.backgroundColor = UIColor.purpleColor()
 
 ### Default styles for all bars
 
-One can change default styles for all types of message bars:
+Finally, one can change default styles for all types of message bars:
 
 ```Swift
 DodoBarDefaultStyles.cornerRadius = 0
