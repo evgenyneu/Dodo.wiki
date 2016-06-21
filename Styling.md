@@ -46,7 +46,7 @@ List of available bar styles:
 
 * **animationHide**: Specify a function for animating the bar when it is hidden. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.hide`. See animation wiki page for more details.
 * **animationHideDuration**: Duration of hide animation. When nil it uses default duration for selected animation function.
-* **animationShow**: Specify a function for animating the bar when it is shown. You can also use of the predefined animation functions, for example: `DodoAnimations.Fade.show`. See animation wiki page for more details.
+* **animationShow**: Specify a function for animating the bar when it is shown. You can also use of the predefined animation functions, for example: `DodoAnimations.fade.show`. See animation wiki page for more details.
 * **animationShowDuration**: Duration of show animation. When nil it uses default duration for selected animation function.
 * **backgroundColor**: Background color of the bar.
 * **borderColor**: Color of bar's border.
@@ -86,7 +86,7 @@ List of available button styles:
 Label styles describe the appearance of the bar's text message. One can use `style.label` property for styling the label, for example:
 
 ```
-view.dodo.style.label.font = UIFont.preferredFontForTextStyle(UIFontTextStyleHeadline)
+view.dodo.style.label.font = UIFont.preferredFont(forTextStyle: UIFontTextStyleHeadline)
 ```
 
 List of available label styles:
