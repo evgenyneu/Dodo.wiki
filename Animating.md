@@ -11,14 +11,14 @@ There are animation presets defined in `DodoAnimations` enum.
 
 ```Swift
 // Use existing animations
-view.dodo.style.bar.animationShow = DodoAnimations.Rotate.show
-view.dodo.style.bar.animationHide = DodoAnimations.SlideRight.hide
+view.dodo.style.bar.animationShow = DodoAnimations.rotate.show
+view.dodo.style.bar.animationHide = DodoAnimations.slideRight.hide
 ```
 
 ```Swift
 // Turn off animation
-view.dodo.style.bar.animationShow = DodoAnimations.NoAnimation.show
-view.dodo.style.bar.animationHide = DodoAnimations.NoAnimation.hide
+view.dodo.style.bar.animationShow = DodoAnimations.noAnimation.show
+view.dodo.style.bar.animationHide = DodoAnimations.noAnimation.hide
 ```
 
 ```Swift
@@ -36,7 +36,7 @@ view.dodo.style.bar.animationShow = { view, duration, locationTop, onCompleted i
   let actualDuration = duration ?? 0.5
   view.alpha = 0
 
-  UIView.animateWithDuration(actualDuration,
+  UIView.animate(withDuration: actualDuration,
     animations: {
       view.alpha = 1
     },
