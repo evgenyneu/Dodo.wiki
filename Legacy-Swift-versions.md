@@ -30,5 +30,21 @@ If you are using CocoaPods add this text to your Podfile and run `pod install`.
 
 ## Swift 1.2
 
-[See Swift 1.2 setup guide](https://github.com/marketplacer/Dodo/wiki/Swift-1.2-setup).
+*Library version / git tag:* 1.0.17
+
+
+#### Add source (iOS 7+)
+
+Simply add [DodoDistrib.swift](https://github.com/marketplacer/Dodo/blob/1.0.17/Distrib/DodoDistrib.swift) file into your Xcode project.
+
+#### Setup with Carthage (iOS 8+)
+
+Alternatively, add `github "marketplacer/Dodo" ~> 1.0` to your Cartfile and run `carthage update`.
+
+#### Setup with CocoaPods (iOS 8+)
+
+If you are using CocoaPods add this text to your Podfile and run `pod install`.
+
+    use_frameworks!
+    pod 'Dodo', '~> 1.0'
 
