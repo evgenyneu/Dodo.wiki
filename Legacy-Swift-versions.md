@@ -2,6 +2,14 @@ Use the following setup instructions for the previous versions of the library if
 
 ## Swift 3.0 Xcode 8 beta
 
+#### Xcode 8 beta 2
+
+*Library version / git tag:* 4.0.0
+
+* *File:* [DodoDistrib.swift](https://github.com/marketplacer/Dodo/blob/4.0.0/Distrib/DodoDistrib.swift)
+* *Carthage:* `github "marketplacer/Dodo" ~> 4.0`
+* *CocoaPods:* `pod 'Dodo', '~> 4.0'`
+
 #### Xcode 8 beta 1
 
 *Library version / git tag:* 3.0.0
