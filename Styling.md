@@ -7,7 +7,7 @@
 One can style message bar for the given view by using its `dodo.style` property. The styles are set before the bar is shown.
 
 ```Swift
-view.dodo.style.bar.backgroundColor = UIColor.black()
+view.dodo.style.bar.backgroundColor = UIColor.black
 ```
 
 ### Styling success, info, warning and error bars
@@ -15,8 +15,8 @@ view.dodo.style.bar.backgroundColor = UIColor.black()
 Here is how one can style all **success** and **error** bars:
 
 ```Swift
-DodoPresets.success.style.bar.backgroundColor = UIColor.black()
-DodoPresets.error.style.bar.backgroundColor = UIColor.purple()
+DodoPresets.success.style.bar.backgroundColor = UIColor.black
+DodoPresets.error.style.bar.backgroundColor = UIColor.purple
 ```
 
 **Note**: The corresponding property of the view style must be empty in order for preset styles to be applied.
