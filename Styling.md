@@ -28,7 +28,7 @@ Finally, one can change default styles for all types of message bars:
 ```Swift
 DodoBarDefaultStyles.cornerRadius = 0
 DodoButtonDefaultStyles.size = CGSize(width: 40, height: 40)
-DodoLabelDefaultStyles.font = UIFont.preferredFont(forTextStyle: UIFontTextStyleFootnote)
+DodoLabelDefaultStyles.font = UIFont.preferredFont(forTextStyle: UIFontTextStyle.footnote)
 ```
 
 **Note**: The corresponding property of the view and preset styles must be empty in order for default styles to be applied.
@@ -86,7 +86,7 @@ List of available button styles:
 Label styles describe the appearance of the bar's text message. One can use `style.label` property for styling the label, for example:
 
 ```
-view.dodo.style.label.font = UIFont.preferredFont(forTextStyle: UIFontTextStyleHeadline)
+view.dodo.style.label.font = UIFont.preferredFont(forTextStyle: UIFontTextStyle.headline)
 ```
 
 List of available label styles:
