@@ -36,6 +36,27 @@ Use the following setup instructions for the previous versions of the library if
 * *Carthage:* `github "marketplacer/Dodo" ~> 3.0`
 * *CocoaPods:* `pod 'Dodo', '~> 3.0'`
 
+## Swift 2.3
+
+*Library version / git tag:* 2.2.1
+
+* *File:* [DodoDistrib.swift](https://github.com/marketplacer/Dodo/blob/2.2.1/Distrib/DodoDistrib.swift)
+* *Carthage:* 
+
+```
+github "marketplacer/Dodo" ~> 2.2
+```
+
+and run `carthage` like `carthage update Dodo --no-use-binaries --platform iOS --toolchain
+com.apple.dt.toolchain.Swift_2_3`
+
+* *CocoaPods:*
+
+```
+swift_version = '2.3'
+pod 'Dodo', '~> 2.2'
+```
+
 ## Swift 2.2
 
 *Library version / git tag:* 2.2.1
