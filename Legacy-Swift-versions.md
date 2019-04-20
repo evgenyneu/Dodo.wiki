@@ -1,6 +1,15 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
 
+## Swift 4.2 Xcode 10
+
+*Library version / git tag:* 12.0.0
+
+* *File:* [DodoDistrib.swift](https://github.com/marketplacer/Dodo/blob/12.0.0/Distrib/DodoDistrib.swift)
+* *Carthage:* `github "marketplacer/Dodo" ~> 12.0`
+* *CocoaPods:* `pod 'Dodo', '~> 12.0'`
+
+
 ## Swift 4.0 Xcode 9.1
 
 *Library version / git tag:* 11.0.2
@@ -117,5 +126,4 @@ pod 'Dodo', '~> 2.2'
 * *File:* [DodoDistrib.swift](https://github.com/marketplacer/Dodo/blob/1.0.17/Distrib/DodoDistrib.swift)
 * *Carthage:* `github "marketplacer/Dodo" ~> 1.0`
 * *CocoaPods:* `pod 'Dodo', '~> 1.0'`
-
 
